@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+altair
+matplotlib
+seaborn
+requests
+openpyxl
+xlrd
+scikit-learn
+python-dateutil
+protobuf==3.20.3
+xlsxwriter
+plotly
+
